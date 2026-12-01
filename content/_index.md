@@ -42,6 +42,7 @@ This service would not exist without the support from companies that trust us an
 * [![Internet Systems Consortium](/images/ISC-logo-for-web.png)](https://www.isc.org/support/)
 * [![HeroDevs](/images/herodevs.png)](https://www.herodevs.com/)
 * [![CHECK24](/images/CHECK24_logo.png)](https://www.check24.de/)
+* [![Automattic](/images/automattic-logo.png)](https://automattic.com)
 {.logos}
 
 ## Packages

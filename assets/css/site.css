@@ -547,12 +547,11 @@ pre code {
   }
 }
 
-/* Wide screen: one row, however many logos there are. */
+/* Wide screen: four to a row.  One row for all of them left a long wordmark
+   only a few pixels tall once there were eight logos. */
 @media (min-width: 60rem) {
   .logos {
-    grid-template-columns: none;
-    grid-auto-columns: minmax(0, 1fr);
-    grid-auto-flow: column;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
