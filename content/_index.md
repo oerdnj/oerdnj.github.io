@@ -41,6 +41,7 @@ This service would not exist without the support from companies that trust us an
 * [![Fastly - Building a better internet for all](/images/fastlyLogo-red-PNG.png)](https://www.fastly.com/fast-forward)
 * [![Internet Systems Consortium](/images/ISC-logo-for-web.png)](https://www.isc.org/support/)
 * [![HeroDevs](/images/herodevs.png)](https://www.herodevs.com/)
+* [![CHECK24](/images/CHECK24_logo.png)](https://www.check24.de/)
 {.logos}
 
 ## Packages
