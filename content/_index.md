@@ -119,16 +119,15 @@ It also warms a heart to know that this project is useful.
 
 ## Sponsors
 
-This section is dedicated to individuals and companies who contribute more than $100 a month or made a significant contribution in a given calendar year.
+This section is dedicated to individuals and companies who made a significant contribution in a given calendar year.
 
 * [Laravel](https://laravel.com) - The PHP Framework for Web Artisans
-* [Stepan Kocourek](https://kocourek.uk)
-* [root360](https://www.root360.de)
-* [Onlime](https://www.onlime.ch/en/)
-* [iO](https://www.iodigital.com/en)
-* [qwertiko](https://www.qwertiko.de)
+* [qwertiko](https://www.qwertiko.de) - Managed Hosting made in Germany
 * [SysEleven](https://www.syseleven.de) - Managed Kubernetes – Made in Germany
 * [CanTrust](https://cantrusthosting.coop/) - Trusted Canadian web hosting
 * [BlackHost](https://black.host) - Unmetered web hosting company
 * [Mythic Beasts](https://www.mythic-beasts.com) - No-nonsense hosting with excellent technical support
 * [Bunny.net](https://bunny.net) - The global content delivery platform that truly hops
+* [Seravo](https://seravo.com) - Premium Hosting and Upkeep for WordPress
+* [conet cloud](https://www.conet.de) - IT Consulting & IT Services for Your Future
+* [JetRails](https://jetrails.com) - Fully Managed eCommerce Hosting & AWS Solutions
