@@ -419,55 +419,6 @@ pre code {
 }
 
 /*
- * Packages.  A list directly under an <h4> is one package repository; show
- * it as a card.  On a wide screen the cards stand two to a row: every h4 and
- * its list are pinned to the same column, and "dense" placement lets each
- * column start again from the first free row, so the headings share one row
- * and the cards the next.
- */
-.section h4 + ul {
-  margin-bottom: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.section h4 + ul > li {
-  height: 100%;
-  padding: 0.8rem 1rem;
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--brand);
-  border-radius: 0.5rem;
-  background: var(--bg-soft);
-}
-
-@media (min-width: 48rem) {
-  .section-packages {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-flow: row dense;
-    column-gap: 1.25rem;
-  }
-
-  .section-packages > * {
-    grid-column: 1 / -1;
-  }
-
-  .section-packages > h4 {
-    align-self: end;
-  }
-
-  .section-packages > h4:nth-of-type(odd),
-  .section-packages > h4:nth-of-type(odd) + ul {
-    grid-column: 1;
-  }
-
-  .section-packages > h4:nth-of-type(even),
-  .section-packages > h4:nth-of-type(even) + ul {
-    grid-column: 2;
-  }
-}
-
-/*
  * Support: the text, then one list whose top-level items are the groups
  * ("Commercial support:", "Ways how to donate:") with the actual options
  * nested under them.  On a wide screen that list stands beside the text.
@@ -725,6 +676,92 @@ pre code {
   background: var(--lts);
 }
 
+/*
+ * Packages: the repository selector drawn by layouts/_shortcodes/install.html.
+ * Each tab is a radio button (hidden) and its label (shown as a pill),
+ * followed by its panel.  The labels line up first and the panels go below
+ * them; only the panel after the checked radio button is shown.  No
+ * JavaScript involved.
+ */
+.install {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.install-tab {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.install > label {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-soft);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.install > label:hover {
+  border-color: var(--link);
+}
+
+.install-tab:checked + label {
+  border-color: var(--link);
+  background: var(--link);
+  color: var(--on-link);
+}
+
+.install-tab:focus-visible + label {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.install-panel {
+  order: 1;
+  flex-basis: 100%;
+  min-width: 0;
+  margin-top: 0.5rem;
+}
+
+.install-tab:not(:checked) + label + .install-panel {
+  display: none;
+}
+
+.install-panel p {
+  margin-bottom: 0.6rem;
+}
+
+.install-panel pre {
+  margin: 0;
+}
+
+.install-panel details {
+  margin-top: 0.6rem;
+}
+
+.install-panel summary {
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.install-panel details pre {
+  margin-top: 0.5rem;
+}
+
+/* The links to the old repository cards land on the tab row. */
+.install > label > span[id] {
+  scroll-margin-top: 1.5rem;
+}
+
 /* Sponsors: the list of names flows into columns. */
 @media (min-width: 36rem) {
   .section-sponsors > ul {
@@ -802,6 +839,11 @@ pre code {
 
   .section-php-lts-by-freexian .cta a {
     padding: 0;
+    color: inherit;
+    text-decoration: underline;
+  }
+
+  .install-tab:checked + label {
     color: inherit;
     text-decoration: underline;
   }

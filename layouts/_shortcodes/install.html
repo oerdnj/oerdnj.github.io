@@ -1,0 +1,32 @@
+{{- /*
+  The repository selector in "Packages": one tab per repository in
+  data/repositories.toml, each with the one-line command that adds that
+  repository and, folded away, the script the command runs.
+
+  The script is layouts/_partials/readme.txt, the same text that is served as
+  packages.sury.org/<repository>/README.txt.  That server is not deployed from
+  here: when the partial changes, the README.txt files there have to be
+  replaced by hand (the built page shows each one in full).
+
+  The tabs are radio buttons and need no JavaScript: the stylesheet hides every
+  panel whose radio button is not checked (see "Packages" in site.css).
+  Without CSS all the panels show, one after another.
+*/ -}}
+<div class="install" role="group" aria-label="Choose a repository">
+{{- range $i, $r := hugo.Data.repositories.repository }}
+  {{- $url := printf "https://packages.sury.org/%s/" .path }}
+  <input type="radio" class="install-tab" name="install-repository" id="install-{{ .path }}"{{ if eq $i 0 }} checked{{ end }}>
+  <label for="install-{{ .path }}">
+    {{- range .anchors }}<span id="{{ . }}"></span>{{ end -}}
+    {{ .name -}}
+  </label>
+  <div class="install-panel">
+    <p>{{ .description | markdownify }} Browse the repository at <a href="{{ $url }}">packages.sury.org/{{ .path }}</a>.</p>
+    <pre><code>curl -sSL {{ $url }}README.txt | bash</code></pre>
+    <details>
+      <summary>What the script does</summary>
+      <pre><code>{{ partial "readme.txt" . }}</code></pre>
+    </details>
+  </div>
+{{- end }}
+</div>

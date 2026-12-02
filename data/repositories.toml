@@ -1,0 +1,30 @@
+# The repositories in the "Packages" section, one tab each, drawn by
+# layouts/_shortcodes/install.html.  The first one is selected when the page
+# opens.
+#
+#   name         the tab's label
+#   path         the directory on packages.sury.org
+#   description  Markdown, shown above the command
+#   anchors      ids of the old repository cards; links to them land on the tab
+
+[[repository]]
+name = "PHP"
+path = "php"
+description = "The main repository now contains PHP 5.6, PHP 7.0-7.4 and PHP 8.0-8.6 coinstallable together."
+anchors = ["php-packages", "debian-dpa"]
+
+[[repository]]
+name = "Apache2"
+path = "apache2"
+description = "The main Apache2 repository for Debian and Ubuntu."
+anchors = ["apache2-packages", "apache2-debian-dpa"]
+
+[[repository]]
+name = "BIND 9.20"
+path = "bind-9.20"
+description = "BIND 9.20 for Debian and Ubuntu."
+
+[[repository]]
+name = "BIND 9.21"
+path = "bind-9.21"
+description = "BIND 9.21, the development branch, for Debian and Ubuntu."
