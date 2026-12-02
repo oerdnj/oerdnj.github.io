@@ -21,7 +21,7 @@ support over an extended period of time.  If you use the PHP packages to run
 business, this is the way to get support and to support this project.
 
 [PHP LTS by Freexian](https://www.freexian.com/lts/php/)
-{.cta}
+{.cta #freexian-repository}
 
 ## Who am I?
 
@@ -50,9 +50,6 @@ This service would not exist without the support from companies that trust us an
 Pick the repository and run the command as root or as a user who can use `sudo`.
 
 {{< install >}}
-
-The [Freexian Repository](https://www.freexian.com/lts/php/) for Debian Stretch, Buster, Bullseye, Bookworm and Trixie and Ubuntu Bionic, Focal, Jammy, Noble and Resolute is the PHP LTS repository prepared together with [Freexian](https://www.freexian.com) with commercial support.
-{#freexian-repository}
 
 ## Supported Releases
 
